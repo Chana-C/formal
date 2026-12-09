@@ -1,6 +1,18 @@
 [
   {
     "id": "work-1",
+    "title": "קליפ חוג מחול אשדוד",
+    "client": "לאהלה גולמן",
+    "year": "",
+    "category": "video",
+    "type": "drive",
+    "src": "https://drive.google.com/file/d/1fCRjrA0n781-nqd0Yw_5UoIlMpeVz4Ap/view?usp=drive_link",
+    "poster": "",
+    "featured": false,
+    "description": ""
+  },
+  {
+    "id": "work-1-2",
     "title": "קליפ חוג נחניאל",
     "client": "מירי מורגנשטרן",
     "year": "",
@@ -24,18 +36,6 @@
     "description": "סרטון השקה למותג אופנה. קונספט, ביום, הפקה בשטח ועריכה. (סרטון דמה – יוחלף בעבודה אמיתית)"
   },
   {
-    "id": "kaveret-rebrand",
-    "title": "מיתוג מחדש · Kaveret Coffee",
-    "client": "Kaveret Coffee",
-    "year": 2025,
-    "category": "branding",
-    "type": "image",
-    "src": "assets/img/posters/p02.svg",
-    "poster": "",
-    "featured": true,
-    "description": "שפה חזותית מלאה לרשת בתי קפה: לוגו, אריזות, שילוט ותפריטים."
-  },
-  {
     "id": "red-hour",
     "title": "קליפ · Red Hour",
     "client": "Red Hour Records",
@@ -48,18 +48,6 @@
     "description": "הפקת קליפ מוזיקלי בלילה אחד: תאורה קולנועית, עשן, שלוש לוקיישנים."
   },
   {
-    "id": "festival-poster",
-    "title": "פוסטר · פסטיבל הקולנוע",
-    "client": "פסטיבל הקולנוע הים-תיכוני",
-    "year": 2024,
-    "category": "print",
-    "type": "image",
-    "src": "assets/img/posters/p04.svg",
-    "poster": "",
-    "featured": true,
-    "description": "סדרת פוסטרים לפסטיבל, הדפסה בפורמט רחב ושילוט חוצות."
-  },
-  {
     "id": "formal-reel",
     "title": "סרט תדמית · Formal Studio",
     "client": "Formal Studio",
@@ -70,18 +58,6 @@
     "poster": "assets/img/posters/p05.svg",
     "featured": false,
     "description": "ריל שנתי – אוסף העבודות הנבחרות של הסטודיו."
-  },
-  {
-    "id": "mono-packaging",
-    "title": "עיצוב אריזה · Mono",
-    "client": "Mono Skincare",
-    "year": 2024,
-    "category": "branding",
-    "type": "image",
-    "src": "assets/img/posters/p06.svg",
-    "poster": "",
-    "featured": false,
-    "description": "אריזות מינימליסטיות לסדרת טיפוח. שחור, לבן ונגיעת אדום."
   },
   {
     "id": "pulse-digital",
@@ -106,17 +82,5 @@
     "poster": "assets/img/posters/p08.svg",
     "featured": false,
     "description": "הפקה מלאה של ערב גאלה: עיצוב במה, תאורה, מיתוג האירוע וסרטון סיכום."
-  },
-  {
-    "id": "atelier-book",
-    "title": "ספר מותג · Atelier",
-    "client": "Atelier Shem",
-    "year": 2023,
-    "category": "print",
-    "type": "image",
-    "src": "assets/img/posters/p09.svg",
-    "poster": "",
-    "featured": false,
-    "description": "ספר מותג 120 עמודים, עיצוב וטיפוגרפיה."
   }
 ]
