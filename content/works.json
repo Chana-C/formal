@@ -1,5 +1,17 @@
 [
   {
+    "id": "work-1",
+    "title": "קליפ חוג נחניאל",
+    "client": "מירי מורגנשטרן",
+    "year": "",
+    "category": "video",
+    "type": "drive",
+    "src": "https://drive.google.com/file/d/1aAB2M6LoTuQ0rM-RdhcUuxEBXunmTXD3/view?usp=drive_link",
+    "poster": "",
+    "featured": false,
+    "description": ""
+  },
+  {
     "id": "noir-launch",
     "title": "קליפ לחוג שבי יעקובוביץ",
     "client": "שבי יעקובוביץ",
