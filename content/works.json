@@ -44,7 +44,7 @@
     "type": "drive",
     "src": "https://drive.google.com/file/d/1OZWX4I1JtBq-acHYn8jeLXjt_YRUqmRb/view?usp=drive_link",
     "poster": "assets/img/posters/p01.svg",
-    "featured": true,
+    "featured": false,
     "description": "סרטון השקה למותג אופנה. קונספט, ביום, הפקה בשטח ועריכה. (סרטון דמה – יוחלף בעבודה אמיתית)"
   },
   {
@@ -56,7 +56,7 @@
     "type": "youtube",
     "src": "https://youtu.be/eRsGyueVLvQ",
     "poster": "assets/img/posters/p03.svg",
-    "featured": true,
+    "featured": false,
     "description": "הפקת קליפ מוזיקלי בלילה אחד: תאורה קולנועית, עשן, שלוש לוקיישנים."
   },
   {
