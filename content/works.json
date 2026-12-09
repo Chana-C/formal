@@ -1,6 +1,18 @@
 [
   {
     "id": "work-1",
+    "title": "קליפ סמינר מעלות שמחה",
+    "client": "",
+    "year": "",
+    "category": "video",
+    "type": "drive",
+    "src": "https://drive.google.com/file/d/1hxwbcwW3od_xDn0r-uwj4MXebagiwE2G/view?usp=drive_link",
+    "poster": "",
+    "featured": false,
+    "description": ""
+  },
+  {
+    "id": "work-1-2",
     "title": "קליפ חוג מחול אשדוד",
     "client": "לאהלה גולמן",
     "year": "",
@@ -12,7 +24,7 @@
     "description": ""
   },
   {
-    "id": "work-1-2",
+    "id": "work-1-2-2",
     "title": "קליפ חוג נחניאל",
     "client": "מירי מורגנשטרן",
     "year": "",
