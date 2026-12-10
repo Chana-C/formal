@@ -1,5 +1,17 @@
 [
   {
+    "id": "work-1",
+    "title": "קליפ סמינר בנות אלישבע",
+    "client": "",
+    "year": "",
+    "category": "video",
+    "type": "auto",
+    "src": "https://www.jumbomail.me/j/Ihup4VPyBkWLzGw",
+    "poster": "",
+    "featured": false,
+    "description": ""
+  },
+  {
     "id": "2026",
     "title": "תיק עבודות 2026",
     "client": "",
@@ -12,7 +24,7 @@
     "description": ""
   },
   {
-    "id": "work-1",
+    "id": "work-1-2",
     "title": "קליפ סמינר מעלות שמחה",
     "client": "",
     "year": "",
@@ -24,7 +36,7 @@
     "description": ""
   },
   {
-    "id": "work-1-2",
+    "id": "work-1-2-2",
     "title": "קליפ חוג מחול אשדוד",
     "client": "לאהלה גולמן",
     "year": "",
@@ -36,7 +48,7 @@
     "description": ""
   },
   {
-    "id": "work-1-2-2",
+    "id": "work-1-2-2-2",
     "title": "קליפ חוג נחניאל",
     "client": "מירי מורגנשטרן",
     "year": "",
