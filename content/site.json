@@ -12,11 +12,11 @@
     "behance": "https://behance.net/"
   },
   "categories": {
-    "video": "וידאו והפקה",
-    "branding": "מיתוג",
-    "print": "דפוס",
-    "digital": "דיגיטל",
-    "event": "הפקת אירועים"
+    "video": "תיק עבודות",
+    "music-videos": "קליפים",
+    "feature-films": "סרטי עלילה",
+    "promotional-videos": "סרטי תדמית",
+    "variance": "שונות.."
   },
   "clients": [
     "סטודיו נואר",
