@@ -1,5 +1,17 @@
 [
   {
+    "id": "ai",
+    "title": "עריכת סרטון AI",
+    "client": "",
+    "year": "",
+    "category": "video",
+    "type": "auto",
+    "src": "https://www.jumbomail.me/he/inbox?t=all&sm=active&rcp=my&pn=1&sortBy=date&asc=true&items=100",
+    "poster": "",
+    "featured": false,
+    "description": ""
+  },
+  {
     "id": "2026",
     "title": "תיק עבודות 2026",
     "client": "",
