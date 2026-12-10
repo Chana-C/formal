@@ -1,9 +1,9 @@
 {
   "brand": "FORMAL",
-  "tagline": "בימוי · וידאו · רחפן · עריכה",
+  "tagline": "בימוי · וידאו · רחפן · עריכה. AI",
   "owner": {
     "name": "השם שלך",
-    "role": "גרפיקאית ומפיקה",
+    "role": "במאית, צלמת ועורכת וידאו",
     "city": "ישראל"
   },
   "contact": {
@@ -34,12 +34,12 @@
   ],
   "creditRoles": [
     "לקוח",
-    "מיתוג",
+    "קליפים",
     "הפקה",
-    "קמפיין",
-    "עיצוב",
+    "סרטי תדמית",
+    "סרטי עלילה",
     "וידאו"
   ],
-  "adminApi": "https://formal-admin.formal-action.workers.dev",
-  "showSourceLink": false
+  "showSourceLink": false,
+  "adminApi": "https://formal-admin.formal-action.workers.dev"
 }
