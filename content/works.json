@@ -1,12 +1,12 @@
 [
   {
     "id": "work-1",
-    "title": "סרט תדמית - רחלי רוזנטל",
+    "title": "סרטון תדמית - דיג'יי שימי אטיאס",
     "client": "",
     "year": "",
     "category": "video",
     "type": "auto",
-    "src": "https://www.jumbomail.me/he/inbox?t=all&sm=active&rcp=my&pn=1&sortBy=date&asc=true&items=100",
+    "src": "https://youtube.com/shorts/PTMK_tIZTPs",
     "poster": "",
     "featured": false,
     "description": ""
@@ -144,8 +144,8 @@
     "description": ""
   },
   {
-    "id": "ai",
-    "title": "עריכת סרטון AI",
+    "id": "work-1-2-2-2-2-2-2-2-2-2",
+    "title": "סרט תדמית - רחלי רוזנטל",
     "client": "",
     "year": "",
     "category": "video",
@@ -156,51 +156,15 @@
     "description": ""
   },
   {
-    "id": "red-hour",
-    "title": "קליפ · Red Hour",
-    "client": "Red Hour Records",
-    "year": 2024,
+    "id": "ai",
+    "title": "עריכת סרטון AI",
+    "client": "",
+    "year": "",
     "category": "video",
-    "type": "youtube",
-    "src": "https://youtu.be/eRsGyueVLvQ",
-    "poster": "assets/img/posters/p03.svg",
-    "featured": false,
-    "description": "הפקת קליפ מוזיקלי בלילה אחד: תאורה קולנועית, עשן, שלוש לוקיישנים."
-  },
-  {
-    "id": "formal-reel",
-    "title": "סרט תדמית · Formal Studio",
-    "client": "Formal Studio",
-    "year": 2025,
-    "category": "video",
-    "type": "youtube",
-    "src": "https://www.youtube.com/watch?v=R6MlUcmOul8",
-    "poster": "assets/img/posters/p05.svg",
-    "featured": false,
-    "description": "ריל שנתי – אוסף העבודות הנבחרות של הסטודיו."
-  },
-  {
-    "id": "pulse-digital",
-    "title": "קמפיין דיגיטל · Pulse",
-    "client": "Pulse Fitness",
-    "year": 2025,
-    "category": "digital",
-    "type": "image",
-    "src": "assets/img/posters/p07.svg",
+    "type": "auto",
+    "src": "https://www.jumbomail.me/he/inbox?t=all&sm=active&rcp=my&pn=1&sortBy=date&asc=true&items=100",
     "poster": "",
     "featured": false,
-    "description": "סט באנרים, סטוריז וריל לרשתות החברתיות."
-  },
-  {
-    "id": "gala-2025",
-    "title": "הפקת אירוע · Gala 2025",
-    "client": "Luma Events",
-    "year": 2025,
-    "category": "event",
-    "type": "youtube",
-    "src": "https://www.youtube.com/watch?v=TLkA0RELQ1g",
-    "poster": "assets/img/posters/p08.svg",
-    "featured": false,
-    "description": "הפקה מלאה של ערב גאלה: עיצוב במה, תאורה, מיתוג האירוע וסרטון סיכום."
+    "description": ""
   }
 ]
